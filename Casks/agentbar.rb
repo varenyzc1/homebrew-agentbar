@@ -1,6 +1,6 @@
 cask "agentbar" do
-  version "0.9.1"
-  sha256 "797b7ebbd9e1fcdc3b0508cd8803de62dc9e5d4dd5388ffde3409be08638b377"
+  version "0.10.0"
+  sha256 "fe40aced6855371d2b0d400e4eaf244f14a0f826a7cfbae0cf2aa48dd9ec5f30"
 
   url "https://github.com/varenyzc1/agentbar/releases/download/v#{version}/AgentBar-macos.zip",
       verified: "github.com/varenyzc1/agentbar/"
